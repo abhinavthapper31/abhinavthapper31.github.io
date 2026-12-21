@@ -37,6 +37,17 @@
   .when{color:var(--muted);font-size:.9rem;min-width:110px}
   .what strong{display:block}
   .what span{color:var(--muted);font-size:.95rem}
+
+  .tl{position:relative;margin-left:8px;padding-left:28px;border-left:2px solid var(--border)}
+  .tl-card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin-bottom:18px}
+  .tl-card::before{content:"";position:absolute;left:-37px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+  .tl-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .tl-head h3{font-size:1.08rem}
+  .tl-head .co{color:var(--accent)}
+  .tl-when{color:var(--muted);font-size:.9rem;white-space:nowrap}
+  .tl-card ul{margin:12px 0 0 18px;color:var(--muted);font-size:.96rem}
+  .tl-card li{margin-bottom:6px}
+  .tl-card li strong{color:var(--text)}
   footer{padding:40px 0 64px;color:var(--muted);font-size:.9rem}
   @media(max-width:600px){h1{font-size:2rem}.timeline li{flex-direction:column;gap:2px}}
 </style>
@@ -104,11 +115,42 @@
 
 <section>
   <h2>Journey</h2>
-  <ul class="timeline">
-    <li><div class="when">2025 — now</div><div class="what"><strong>Expedia Group — Software Engineer 3</strong><span>Distributed backend systems, data pipelines, AI agent infrastructure. Operational excellence lead.</span></div></li>
-    <li><div class="when">Earlier</div><div class="what"><strong>Birdeye · Tata 1mg</strong><span>Backend engineering across SaaS and healthcare.</span></div></li>
-    <li><div class="when">2016 — 2020</div><div class="what"><strong>Delhi Technological University</strong><span>B.Tech, Computer Engineering, Distinction First Class.</span></div></li>
-  </ul>
+  <div class="tl">
+
+    <div class="tl-card">
+      <div class="tl-head"><h3>Software Engineer 3 · <span class="co">Expedia Group</span></h3><div class="tl-when">Mar 2025 — Present · Gurugram</div></div>
+      <ul>
+        <li>Architected Accelerator aggregation pipeline (Spark/EMR → Kafka → Valkey → GraphQL) serving <strong>~5M cached keys</strong>; page latency <strong>~5–6s → 232ms p95</strong>, zero observed errors over 4 months in production.</li>
+        <li>Revamped demand-metrics pipelines processing <strong>~700GB/day</strong> of click/search data, reporting APIs at ~110ms p99.</li>
+        <li>Built the <strong>MCP integration for Expedia's Partner AI agent</strong> — approval-gated writes and persistent tool drafts across <strong>1.2M+ properties</strong>; prototyped multi-agent (A2A/A2UI) workflows.</li>
+        <li>Led metrics modernisation: downstream API p99 <strong>800ms → 30ms (~25x)</strong>, 99.97% request success across 2M+ requests. Operational excellence lead for four production services at 99.9% availability.</li>
+      </ul>
+    </div>
+
+    <div class="tl-card">
+      <div class="tl-head"><h3>Software Engineer · <span class="co">Birdeye</span></h3><div class="tl-when">Jun 2023 — Feb 2025 · Gurugram</div></div>
+      <ul>
+        <li>Revamped the self-serve integration platform and CRM ecosystem: business integration setup <strong>7 days → 1 day</strong>, 30 new businesses onboarded.</li>
+        <li>Two-way appointment synchronisation and API write-backs enabling access to <strong>~600K customers</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="tl-card">
+      <div class="tl-head"><h3>Software Development Engineer · <span class="co">Tata 1mg</span></h3><div class="tl-when">Aug 2020 — May 2023 · Gurugram</div></div>
+      <ul>
+        <li>Automated earnings calculation for doctor–patient interactions, enabling monthly revenue reporting for <strong>~200 doctors</strong>.</li>
+        <li>Migrated appointment transaction data RDBMS → MongoDB via SQS; Redis/Hibernate-backed APIs, <strong>+15% API performance (p95)</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="tl-card">
+      <div class="tl-head"><h3>B.Tech, Computer Engineering · <span class="co">Delhi Technological University</span></h3><div class="tl-when">2016 — 2020</div></div>
+      <ul>
+        <li>Distinction First Class.</li>
+      </ul>
+    </div>
+
+  </div>
 </section>
 
 <footer>
