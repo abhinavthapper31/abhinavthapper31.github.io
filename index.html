@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhinav Thapper — Backend & AI Agent Infrastructure</title>
+<meta name="description" content="Backend engineer building distributed systems, data pipelines, and AI agent infrastructure.">
+<style>
+  :root{--bg:#0d1117;--surface:#161b22;--border:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;--accent2:#3fb950}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  header{padding:72px 0 48px;border-bottom:1px solid var(--border)}
+  h1{font-size:2.6rem;letter-spacing:-.02em}
+  .tagline{font-size:1.25rem;color:var(--muted);margin-top:12px;max-width:640px}
+  .tagline strong{color:var(--text)}
+  .links{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+  .links a{color:var(--accent);text-decoration:none;border:1px solid var(--border);padding:8px 16px;border-radius:8px;background:var(--surface);font-size:.95rem}
+  .links a:hover{border-color:var(--accent)}
+  section{padding:48px 0;border-bottom:1px solid var(--border)}
+  h2{font-size:1.4rem;margin-bottom:24px;letter-spacing:-.01em}
+  .pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px}
+  .card h3{font-size:1.05rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .project{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px;margin-bottom:16px}
+  .project h3{font-size:1.15rem}
+  .project h3 a{color:var(--accent);text-decoration:none}
+  .project h3 a:hover{text-decoration:underline}
+  .project p{color:var(--muted);margin-top:8px;font-size:.98rem}
+  .tags{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+  .tag{font-size:.8rem;color:var(--accent2);border:1px solid var(--border);border-radius:999px;padding:2px 10px}
+  .status{font-size:.85rem;color:var(--accent2)}
+  .timeline{list-style:none}
+  .timeline li{padding:14px 0;border-bottom:1px solid var(--border);display:flex;gap:20px}
+  .timeline li:last-child{border-bottom:none}
+  .when{color:var(--muted);font-size:.9rem;min-width:110px}
+  .what strong{display:block}
+  .what span{color:var(--muted);font-size:.95rem}
+  footer{padding:40px 0 64px;color:var(--muted);font-size:.9rem}
+  @media(max-width:600px){h1{font-size:2rem}.timeline li{flex-direction:column;gap:2px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Abhinav Thapper</h1>
+  <p class="tagline">Backend engineer building <strong>distributed systems</strong>,
+  <strong>data pipelines</strong>, and <strong>AI agent infrastructure</strong>.
+  6+ years across travel, healthcare, and SaaS — currently Software Engineer 3
+  at Expedia Group.</p>
+  <p class="tagline">I like systems that stay up, pipelines that don't lose data,
+  and agents that do real work instead of demos.</p>
+  <div class="links">
+    <a href="https://github.com/abhinavthapper31">GitHub</a>
+    <a href="#">LinkedIn</a>
+    <a href="#writing">Writing</a>
+    <a href="#projects">Projects</a>
+  </div>
+</header>
+
+<section>
+  <h2>What I work on</h2>
+  <div class="pillars">
+    <div class="card">
+      <h3>Distributed backend systems</h3>
+      <p>Java, Kotlin, Python. Services at scale; operational excellence lead
+      for 4 Tier-4 applications at 99.9% availability.</p>
+    </div>
+    <div class="card">
+      <h3>Data pipelines</h3>
+      <p>Kafka, Spark, AWS. Streaming and batch systems moving production
+      data reliably.</p>
+    </div>
+    <div class="card">
+      <h3>AI agent infrastructure</h3>
+      <p>MCP servers, agent tooling, and workflows where agents write to
+      systems of record with verification — not just chat.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Things I've built</h2>
+
+  <div class="project">
+    <h3><a href="https://github.com/abhinavthapper31/health-agent-notion">Health Agent — voice meal logging into Notion</a></h3>
+    <p class="status">In daily personal use · December 2026</p>
+    <p>In the big calorie apps, voice/AI logging and long-range trend charts
+    are premium features, and your history lives in their database. So I built
+    my own: say what you ate, an AI agent logs it into Notion, verifies the
+    write, refreshes a custom dashboard, and reports what's left of today's
+    budget. Assumptions recorded in every entry, automated monthly backups,
+    data in a schema I own.</p>
+    <div class="tags"><span class="tag">AI agents</span><span class="tag">Notion</span><span class="tag">MCP</span><span class="tag">scheduled jobs</span></div>
+  </div>
+
+  <!-- Add future projects here: copy the .project block above. -->
+</section>
+
+<section id="writing">
+  <h2>Writing</h2>
+  <div class="project">
+    <h3>Calorie apps charge for this. My AI agent does it by voice, into Notion, for free.</h3>
+    <p class="status">Coming soon</p>
+    <p>How the health-agent setup works: natural-language logging, verified
+    writes to a system of record, a generated dashboard, and why data
+    ownership beats another subscription.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Journey</h2>
+  <ul class="timeline">
+    <li><div class="when">2025 — now</div><div class="what"><strong>Expedia Group — Software Engineer 3</strong><span>Distributed backend systems, data pipelines, AI agent infrastructure. Operational excellence lead.</span></div></li>
+    <li><div class="when">Earlier</div><div class="what"><strong>Birdeye · Tata 1mg</strong><span>Backend engineering across SaaS and healthcare.</span></div></li>
+    <li><div class="when">2016 — 2020</div><div class="what"><strong>Delhi Technological University</strong><span>B.Tech, Computer Engineering, Distinction First Class.</span></div></li>
+  </ul>
+</section>
+
+<footer>
+  Built as a static page — no trackers, no cookies.
+  Code and projects on <a href="https://github.com/abhinavthapper31" style="color:var(--accent)">GitHub</a>.
+</footer>
+
+</div>
+</body>
+</html>
