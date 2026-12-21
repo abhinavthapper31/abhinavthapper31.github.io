@@ -10,8 +10,8 @@
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6}
   .wrap{max-width:860px;margin:0 auto;padding:0 24px}
-  header{padding:72px 0 48px;border-bottom:1px solid var(--border)}
-  h1{font-size:2.6rem;letter-spacing:-.02em}
+  header{padding:96px 0 56px;border-bottom:1px solid var(--border)} .eyebrow{color:var(--accent);font-size:.85rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px} .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-top:40px} .metric{background:var(--surface);padding:18px} .metric b{display:block;font-size:1.5rem;color:var(--accent)} .metric span{color:var(--muted);font-size:.85rem}
+  h1{font-size:3.4rem;letter-spacing:-.03em;line-height:1.05;background:linear-gradient(120deg,#f2ead8 30%,#d4af37 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
   .tagline{font-size:1.25rem;color:var(--muted);margin-top:12px;max-width:640px}
   .tagline strong{color:var(--text)}
   .links{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
@@ -56,17 +56,23 @@
 <div class="wrap">
 
 <header>
+  <div class="eyebrow">Software Engineer 3 · Expedia Group</div>
   <h1>Abhinav Thapper</h1>
   <p class="tagline">Building <strong>distributed systems</strong>,
   <strong>data pipelines</strong>, and <strong>AI agent infrastructure</strong>.
-  6+ years across travel, healthcare, and SaaS — currently Software Engineer 3
-  at Expedia Group.</p>
+  6+ years across travel, healthcare, and SaaS — </p>
   <p class="tagline">I like systems that stay up, pipelines that don't lose data,
   and agents that do real work instead of demos.</p>
   <div class="links">
     <a href="https://github.com/abhinavthapper31">GitHub</a>
     <a href="https://www.linkedin.com/in/abhinav-thapper/">LinkedIn</a>
     <a href="#projects">Projects</a>
+  </div>
+  <div class="metrics">
+    <div class="metric"><b>1.2M+</b><span>properties reached via Partner AI agent (MCP) integration</span></div>
+    <div class="metric"><b>~700GB/day</b><span>click/search data processed daily in demand-metrics pipelines</span></div>
+    <div class="metric"><b>99.97%</b><span>request success across 2M+ requests after modernisation</span></div>
+    <div class="metric"><b>~25x</b><span>Metrics API p99 cut, 800ms → 30ms</span></div>
   </div>
   <p class="tagline" style="font-size:1rem;margin-top:28px">Java · Kotlin · Python · Kafka · Spark · AWS · MCP / agent orchestration · SLOs &amp; observability</p>
 </header>
